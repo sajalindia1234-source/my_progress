@@ -21,7 +21,6 @@ class Solution:
 
         low = 0
         high =  len(nums)-1
-        ans = []
         while low <= high:
             mid = low + (high-low) // 2
 
