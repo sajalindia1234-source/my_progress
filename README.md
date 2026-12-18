@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/sajalindia1234-source/my_progress/tree/master/0455-assign-cookies) |
 | [0704-binary-search](https://github.com/sajalindia1234-source/my_progress/tree/master/0704-binary-search) |
 | [0860-lemonade-change](https://github.com/sajalindia1234-source/my_progress/tree/master/0860-lemonade-change) |
+| [0875-koko-eating-bananas](https://github.com/sajalindia1234-source/my_progress/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sajalindia1234-source/my_progress/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/sajalindia1234-source/my_progress/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Backtracking
@@ -136,5 +137,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sajalindia1234-source/my_progress/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/sajalindia1234-source/my_progress/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/sajalindia1234-source/my_progress/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/sajalindia1234-source/my_progress/tree/master/0875-koko-eating-bananas) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/sajalindia1234-source/my_progress/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 <!---LeetCode Topics End-->
